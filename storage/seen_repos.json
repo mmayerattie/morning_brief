@@ -1,23 +1,9 @@
 {
   "repos": [
-    "thedotmack/claude-mem",
-    "sherlock-project/sherlock",
-    "HKUDS/DeepTutor",
-    "heygen-com/hyperframes",
-    "anthropics/skills",
-    "kajisho5/ffmpeg-skill",
-    "milind-soni/OpenMausBot",
-    "pingdotgg/t3code",
-    "elementalsouls/Claude-BugHunter",
-    "google-labs-code/stitch-skills",
-    "Ebony-Vinyl/dsh-our-free-model",
-    "backnotprop/plannotator",
-    "cloudflare/security-audit-skill",
-    "pbakaus/impeccable",
-    "yetone/magpie",
     "Nutlope/hallmark",
-    "Jakeschincariol/instagram-agent-skill",
-    "vercel-labs/agent-browser",
-    "AgriciDaniel/claude-seo"
+    "pingdotgg/t3code",
+    "milind-soni/OpenMausBot",
+    "cloudflare/security-audit-skill",
+    "anthropics/skills"
   ]
 }
