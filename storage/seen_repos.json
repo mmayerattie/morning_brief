@@ -1,9 +1,14 @@
 {
   "repos": [
+    "thedotmack/claude-mem",
+    "Jakeschincariol/instagram-agent-skill",
+    "anthropics/skills",
     "Nutlope/hallmark",
     "pingdotgg/t3code",
-    "milind-soni/OpenMausBot",
+    "HKUDS/DeepTutor",
+    "backnotprop/plannotator",
     "cloudflare/security-audit-skill",
-    "anthropics/skills"
+    "milind-soni/OpenMausBot",
+    "Ebony-Vinyl/dsh-our-free-model"
   ]
 }
