@@ -1,14 +1,19 @@
 {
   "repos": [
-    "thedotmack/claude-mem",
-    "Jakeschincariol/instagram-agent-skill",
-    "anthropics/skills",
-    "Nutlope/hallmark",
-    "pingdotgg/t3code",
     "HKUDS/DeepTutor",
+    "AgriciDaniel/claude-seo",
+    "milind-soni/OpenMausBot",
+    "Nutlope/hallmark",
     "backnotprop/plannotator",
     "cloudflare/security-audit-skill",
-    "milind-soni/OpenMausBot",
-    "Ebony-Vinyl/dsh-our-free-model"
+    "google-labs-code/stitch-skills",
+    "anthropics/skills",
+    "Jakeschincariol/instagram-agent-skill",
+    "Ebony-Vinyl/dsh-our-free-model",
+    "pbakaus/impeccable",
+    "thedotmack/claude-mem",
+    "sherlock-project/sherlock",
+    "yetone/magpie",
+    "pingdotgg/t3code"
   ]
 }
