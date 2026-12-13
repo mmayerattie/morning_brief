@@ -1,9 +1,14 @@
 {
   "repos": [
-    "mvanhorn/last30days-skill",
-    "backnotprop/plannotator",
     "BaaRai/ARTEX",
+    "google-labs-code/stitch-skills",
+    "lemomo-ai/lemo-opuscar",
+    "HKUDS/CLI-Anything",
+    "backnotprop/plannotator",
     "elementalsouls/Claude-BugHunter",
-    "google-labs-code/stitch-skills"
+    "kajisho5/ffmpeg-skill",
+    "p-e-w/heretic",
+    "pingdotgg/t3code",
+    "mvanhorn/last30days-skill"
   ]
 }
