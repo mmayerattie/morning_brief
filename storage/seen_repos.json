@@ -1,14 +1,19 @@
 {
   "repos": [
-    "BaaRai/ARTEX",
-    "google-labs-code/stitch-skills",
-    "lemomo-ai/lemo-opuscar",
-    "HKUDS/CLI-Anything",
     "backnotprop/plannotator",
     "elementalsouls/Claude-BugHunter",
+    "jingyaogong/minimind",
     "kajisho5/ffmpeg-skill",
+    "obra/superpowers",
+    "cursor/plugins",
+    "HKUDS/CLI-Anything",
     "p-e-w/heretic",
+    "mvanhorn/last30days-skill",
+    "anthropics/skills",
+    "google-labs-code/stitch-skills",
     "pingdotgg/t3code",
-    "mvanhorn/last30days-skill"
+    "BaaRai/ARTEX",
+    "arjun988/blender-skills",
+    "lemomo-ai/lemo-opuscar"
   ]
 }
