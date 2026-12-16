@@ -1,19 +1,23 @@
 {
   "repos": [
-    "backnotprop/plannotator",
-    "elementalsouls/Claude-BugHunter",
-    "jingyaogong/minimind",
-    "kajisho5/ffmpeg-skill",
-    "obra/superpowers",
     "cursor/plugins",
-    "HKUDS/CLI-Anything",
+    "LadybirdBrowser/ladybird",
+    "elementalsouls/Claude-BugHunter",
     "p-e-w/heretic",
-    "mvanhorn/last30days-skill",
-    "anthropics/skills",
+    "jingyaogong/minimind",
+    "lemomo-ai/lemo-opuscar",
     "google-labs-code/stitch-skills",
-    "pingdotgg/t3code",
+    "HKUDS/CLI-Anything",
+    "mvanhorn/last30days-skill",
+    "kajisho5/ffmpeg-skill",
+    "backnotprop/plannotator",
     "BaaRai/ARTEX",
     "arjun988/blender-skills",
-    "lemomo-ai/lemo-opuscar"
+    "stablyai/orca",
+    "pingdotgg/t3code",
+    "EL4CTEO/blender-skills",
+    "anthropics/skills",
+    "VoltAgent/awesome-design-md",
+    "obra/superpowers"
   ]
 }
