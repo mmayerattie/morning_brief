@@ -1,27 +1,9 @@
 {
   "repos": [
-    "LadybirdBrowser/ladybird",
-    "Tencent/LoopForge",
-    "kajisho5/ffmpeg-skill",
-    "anthropics/skills",
-    "lemomo-ai/lemo-opuscar",
-    "HKUDS/CLI-Anything",
-    "obra/superpowers",
-    "mksglu/context-mode",
-    "MengTo/Skills",
-    "google-labs-code/stitch-skills",
     "openai/plugins",
-    "elementalsouls/Claude-BugHunter",
-    "BaaRai/ARTEX",
-    "cursor/plugins",
-    "VoltAgent/awesome-design-md",
-    "arjun988/blender-skills",
-    "p-e-w/heretic",
-    "backnotprop/plannotator",
-    "pingdotgg/t3code",
+    "HKUDS/CLI-Anything",
     "mvanhorn/last30days-skill",
-    "stablyai/orca",
-    "EL4CTEO/blender-skills",
-    "jingyaogong/minimind"
+    "elementalsouls/Claude-BugHunter",
+    "BaaRai/ARTEX"
   ]
 }
