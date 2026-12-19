@@ -1,9 +1,14 @@
 {
   "repos": [
-    "openai/plugins",
+    "google-labs-code/stitch-skills",
+    "BaaRai/ARTEX",
+    "cursor/plugins",
     "HKUDS/CLI-Anything",
-    "mvanhorn/last30days-skill",
+    "stablyai/orca",
     "elementalsouls/Claude-BugHunter",
-    "BaaRai/ARTEX"
+    "pingdotgg/t3code",
+    "openai/plugins",
+    "mvanhorn/last30days-skill",
+    "p-e-w/heretic"
   ]
 }
