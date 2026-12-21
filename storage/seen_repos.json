@@ -1,19 +1,21 @@
 {
   "repos": [
-    "mvanhorn/last30days-skill",
+    "MengTo/Skills",
+    "LadybirdBrowser/ladybird",
     "VoltAgent/awesome-design-md",
-    "cursor/plugins",
-    "google-labs-code/stitch-skills",
-    "anthropics/skills",
-    "elementalsouls/Claude-BugHunter",
-    "openai/plugins",
     "kajisho5/ffmpeg-skill",
-    "p-e-w/heretic",
-    "pingdotgg/t3code",
-    "stablyai/orca",
-    "BaaRai/ARTEX",
+    "anthropics/skills",
     "mksglu/context-mode",
     "obra/superpowers",
-    "HKUDS/CLI-Anything"
+    "elementalsouls/Claude-BugHunter",
+    "HKUDS/CLI-Anything",
+    "pingdotgg/t3code",
+    "cursor/plugins",
+    "stablyai/orca",
+    "p-e-w/heretic",
+    "google-labs-code/stitch-skills",
+    "BaaRai/ARTEX",
+    "mvanhorn/last30days-skill",
+    "openai/plugins"
   ]
 }
