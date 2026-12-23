@@ -1,23 +1,9 @@
 {
   "repos": [
-    "heygen-com/hyperframes",
-    "pingdotgg/t3code",
-    "elementalsouls/Claude-BugHunter",
-    "kajisho5/ffmpeg-skill",
-    "MengTo/Skills",
-    "anthropics/skills",
-    "stablyai/orca",
     "BaaRai/ARTEX",
-    "obra/superpowers",
+    "elementalsouls/Claude-BugHunter",
     "openai/plugins",
-    "HKUDS/CLI-Anything",
-    "LadybirdBrowser/ladybird",
-    "lemomo-ai/lemo-opuscar",
-    "mksglu/context-mode",
-    "mvanhorn/last30days-skill",
-    "p-e-w/heretic",
-    "google-labs-code/stitch-skills",
-    "VoltAgent/awesome-design-md",
-    "cursor/plugins"
+    "stablyai/orca",
+    "p-e-w/heretic"
   ]
 }
