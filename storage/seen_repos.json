@@ -1,9 +1,14 @@
 {
   "repos": [
+    "MengTo/Skills",
+    "google-gemini/gemini-skills",
+    "p-e-w/heretic",
     "BaaRai/ARTEX",
-    "elementalsouls/Claude-BugHunter",
-    "openai/plugins",
     "stablyai/orca",
-    "p-e-w/heretic"
+    "openai/plugins",
+    "langbot-app/LangBot",
+    "mvanhorn/last30days-skill",
+    "elementalsouls/Claude-BugHunter",
+    "VoltAgent/awesome-design-md"
   ]
 }
