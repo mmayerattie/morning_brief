@@ -1,14 +1,19 @@
 {
   "repos": [
-    "MengTo/Skills",
-    "google-gemini/gemini-skills",
     "p-e-w/heretic",
     "BaaRai/ARTEX",
-    "stablyai/orca",
+    "jesdga95/basalt",
+    "thesysdev/openui",
+    "ccch1mneyyy/dsh-Go",
     "openai/plugins",
+    "mksglu/context-mode",
+    "MengTo/Skills",
     "langbot-app/LangBot",
-    "mvanhorn/last30days-skill",
     "elementalsouls/Claude-BugHunter",
+    "cursor/plugins",
+    "mvanhorn/last30days-skill",
+    "stablyai/orca",
+    "google-gemini/gemini-skills",
     "VoltAgent/awesome-design-md"
   ]
 }
