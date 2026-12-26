@@ -1,19 +1,24 @@
 {
   "repos": [
-    "p-e-w/heretic",
-    "BaaRai/ARTEX",
-    "jesdga95/basalt",
-    "thesysdev/openui",
-    "ccch1mneyyy/dsh-Go",
     "openai/plugins",
-    "mksglu/context-mode",
-    "MengTo/Skills",
-    "langbot-app/LangBot",
-    "elementalsouls/Claude-BugHunter",
-    "cursor/plugins",
+    "ccch1mneyyy/dsh-Go",
     "mvanhorn/last30days-skill",
+    "BaaRai/ARTEX",
+    "p-e-w/heretic",
+    "jesdga95/basalt",
+    "cursor/plugins",
     "stablyai/orca",
+    "shanraisshan/claude-code-best-practice",
+    "wondelai/skills",
+    "jundot/omlx",
+    "elementalsouls/Claude-BugHunter",
+    "zhouxiaoka/autoclip",
+    "langbot-app/LangBot",
+    "mksglu/context-mode",
+    "thesysdev/openui",
     "google-gemini/gemini-skills",
-    "VoltAgent/awesome-design-md"
+    "VoltAgent/awesome-design-md",
+    "MengTo/Skills",
+    "unslothai/unsloth"
   ]
 }
