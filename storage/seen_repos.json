@@ -1,9 +1,14 @@
 {
   "repos": [
     "jesdga95/basalt",
+    "Leonxlnx/cinetic",
+    "stablyai/orca",
+    "BaaRai/ARTEX",
+    "google-gemini/demolab",
     "langbot-app/LangBot",
-    "BitterSecurity/Decepticon",
+    "openai/plugins",
     "0x0funky/agent-sprite-forge",
-    "Leonxlnx/cinetic"
+    "Thysrael/Horizon",
+    "BitterSecurity/Decepticon"
   ]
 }
