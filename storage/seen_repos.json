@@ -1,14 +1,19 @@
 {
   "repos": [
-    "jesdga95/basalt",
-    "Leonxlnx/cinetic",
-    "stablyai/orca",
-    "BaaRai/ARTEX",
-    "google-gemini/demolab",
+    "fastrepl/anarlog",
+    "Thysrael/Horizon",
     "langbot-app/LangBot",
     "openai/plugins",
+    "stablyai/orca",
+    "BitterSecurity/Decepticon",
+    "google-gemini/demolab",
+    "kalil0321/reverse-api-engineer",
+    "magnitudedev/magnitude",
+    "Leonxlnx/cinetic",
+    "artemnovitckii/claude-animation-skills",
+    "ccch1mneyyy/dsh-Go",
+    "jesdga95/basalt",
     "0x0funky/agent-sprite-forge",
-    "Thysrael/Horizon",
-    "BitterSecurity/Decepticon"
+    "BaaRai/ARTEX"
   ]
 }
